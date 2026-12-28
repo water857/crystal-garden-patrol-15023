@@ -1,0 +1,47 @@
+$ godot --version
+4.8.stable.official.6b1d9928d
+$ godot --headless --path starter --quit-after 8
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STARTER_EXIT=0
+$ godot --headless --path reference --quit-after 8
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+REFERENCE_EXIT=0
+$ godot --headless --path reference --script test.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS 01 | Initial state: 3 roles, 3 beds, 60.0 seconds
+PASS 02 | BFS: obstacle detour from (1,1) to (9,1) is 10 orthogonal steps
+PASS 03 | Blocked and out-of-bounds commands rejected atomically
+PASS 04 | Group order accepted
+PASS 05 | Three group formation targets distinct
+PASS 06 | Each movement pulse costs 1 energy
+PASS 07 | Standing at well restores 3 up to cap 14
+PASS 08 | Pause freezes simulation and blocks route edits
+PASS 09 | Resume accepts order
+PASS 10 | Seven moves from northwest well to Moonroot
+PASS 11 | Correct role restores bed after six work pulses
+PASS 12 | Restored bed caps progress and stops energy drain
+PASS 13 | Wrong role cannot restore bed
+PASS 14 | No movement with zero energy, no negative energy
+PASS 15 | 60 seconds without objectives loses
+PASS 16 | Terminal state ignores gameplay orders
+PASS 17 | Reset clears state
+PASS 18 | Scene input A selects all
+PASS 19 | Scene input Shift+2 adds second gardener
+PASS 20 | Scene left click selects the unit on the board
+PASS 21 | Scene right click on obstacle does not order
+PASS 22 | Scene keyboard cursor/Enter orders route
+PASS 23 | Scene Pause button pauses
+PASS 24 | Scene Pause button resumes
+PASS 25 | Scene Restart button resets
+PASS 26 | Player route to first wells all arrivals
+PASS 27 | First wells recharge all three
+PASS 28 | Moss and Dew restore; Fern stages at central well
+PASS 29 | Fern recharges at east well
+PASS 30 | Scene-input route wins before 60 seconds
+WIN_STATE tick=45 elapsed=11.25 remaining=48.75 beds=3 orders=8
+PASS 31 | Actual scene _process advances fixed-step game clock
+RESULT 31/31 passed; failures=0
+TEST_EXIT=0
